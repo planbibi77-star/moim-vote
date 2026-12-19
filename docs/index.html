@@ -217,13 +217,8 @@ body {
   .vote-btn.yes { background: #16A34A; color: #052E16; }
   .vote-btn.no { background: #DC2626; color: #FFF1F2; }
 }
-.vote-btn.picked { box-shadow: 0 0 0 3px var(--card), 0 0 0 6px currentColor; }
-.vote-btn.yes.picked { color: var(--yes); }
-.vote-btn.no.picked { color: var(--no); }
-@media (prefers-color-scheme: dark) {
-  .vote-btn.yes.picked { color: #22C55E; }
-  .vote-btn.no.picked { color: #F87171; }
-}
+.vote-btn.picked { box-shadow: 0 0 0 3px var(--card), 0 0 0 6px var(--text); }
+.vote-btn.picked::after { content: " ✓"; font-weight: 900; }
 .vote-msg { margin: 0; min-height: 20px; font-size: 14px; font-weight: 600; }
 .vote-msg.info { color: var(--quiet); }
 .vote-msg.ok { color: var(--yes); }
